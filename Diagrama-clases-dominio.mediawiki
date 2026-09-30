@@ -1,1 +1,0 @@
-<img width="1569" height="2996" alt="Diagrama_Arquitectura_Hexagonal_SotoStyle_page-0001" src="https://github.com/user-attachments/assets/a7ddb36d-a0b0-40ce-adb2-24c87e4545d8" />
